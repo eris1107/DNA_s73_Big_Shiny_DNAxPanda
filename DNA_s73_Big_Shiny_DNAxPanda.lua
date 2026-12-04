@@ -464,7 +464,7 @@ angelic highschool walrus
 angler fish
 angrylion fish
 astra damsel
-axolotl
+aurora narwhal
 banditfish
 basalt ghost shark
 blobby shieldfish
@@ -622,13 +622,13 @@ pyrafruit relic
 embercrux
 midnight star squid
 evolved enchant stone
-abyss seahorse
 abyssal maw angler
 alligator snapper
 ancient pufferfish
 aquaceratops
 aurora butterfly fish
 azul crab
+axolotl
 baby fiery shark
 balloon shrimp
 bandit octopus
@@ -721,7 +721,6 @@ og snail
 outlaw seahorse
 pastel easter sawfish
 pizza clownfish
-plasma shark
 polkadot party fish
 primal axolotl
 primal lobster
@@ -778,6 +777,7 @@ wizard stingray
     ]],
     Mythic = [[
 abyr squid
+abyss seahorse
 aetherhorn charger
 ancient relic crocodile
 ancient squid
@@ -785,7 +785,6 @@ armor catfish
 astral kelpie
 astronaut manatee
 aurora manatee
-aurora narwhal
 ax-0tl
 baby maya fish
 bashfin shark
@@ -867,6 +866,7 @@ pinata crab
 pinata squid
 pirate sailfish
 plasma serpent
+plasma shark
 postmaster koi
 primordial octopus
 prisoner fish
