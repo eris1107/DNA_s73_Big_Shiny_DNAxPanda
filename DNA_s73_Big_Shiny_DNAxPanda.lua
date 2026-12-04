@@ -627,6 +627,7 @@ alligator snapper
 ancient pufferfish
 aquaceratops
 aurora butterfly fish
+aurora manatee
 azul crab
 axolotl
 baby fiery shark
@@ -784,7 +785,6 @@ ancient squid
 armor catfish
 astral kelpie
 astronaut manatee
-aurora manatee
 ax-0tl
 baby maya fish
 bashfin shark
